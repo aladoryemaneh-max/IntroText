@@ -106,3 +106,56 @@ See the [summaries/](/summaries/) folder for lecture note summaries by week.
 ## Ergnonomics
 - [Powerlifting as back pain prevention](https://www.youtube.com/watch?v=WxN9VzwoGGw) - by No Boilerplate
 
+# Lab Week 4 – GitHub.dev Editor
+
+## Keyboard shortcuts
+
+**Shortcuts I frequently use:**
+- cmd-C — Copy
+- cmd-V — Paste
+- cmd-Z — Undo
+- cmd-S — Save
+- cmd-Shift-V — Markdown preview in VS Code
+- cmd-X - Cut
+- cmd-M - Minimize
+- cmd-P - Print
+
+**Shortcuts I would like to start using:**
+- cmd-A — Select all
+- cmd-D — Select next matching word
+- cmd-Shift-F — Search across files
+- cmd-Q - Quit
+
+
+## Search Experiments
+
+Try searching for the word "line"
+
+Line
+line
+lines
+line 5
+line-7
+line72TODO
+line73.4
+end of line
+end-of-line
+outline
+linear
+line 11
+
+Try searching (Ctrl-F) for the word **line**
+
+- Hover over all the icons in the Search dialog to see what they mean
+- Try toggling:
+  - Match Case
+  - Match Whole Word
+- Enable **Regex Search** and try the following patterns:
+
+
+line\d
+line\d+
+line\d*
+^line
+line$
+
